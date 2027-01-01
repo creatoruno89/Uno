@@ -1,0 +1,8 @@
+{
+  "_help": "The order form uses this file as long as the order tracker is not connected. earliest is the first day clients can pick, like \"2027-01-12\". Leave it empty and the form works it out. Add each confirmed order to orders as {\"delivery\":\"YYYY-MM-DD\",\"type\":\"Reel\"} (type is Reel, Ad or Launch), with a comma between orders but not after the last one. Add days off to closed, for example \"2026-12-25\". Save the file and the form updates for everyone.",
+  "earliest": "",
+  "orders": [
+    { "delivery": "2026-12-18", "type": "Launch" }
+  ],
+  "closed": []
+}
